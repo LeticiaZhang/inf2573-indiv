@@ -69,18 +69,18 @@ The professor's feedback was that the next level for our product would be making
 
 We agreed that the simplest starting point would be a **generative AI step for creating each player's character, using the visual style we had already established**.
 
-#### What we built (lucid branch, November 17-22)
+#### What we built
 
-Our group's commits on the `claude/lucid-heisenberg-cgg0ll` branch during this period, made with the help of Claude Code, show how these discussions turned into changes:
+Our group's changes to the game this week, made with the help of Claude Code, show how these discussions turned into changes:
 
-- **Generative portraits (Nov 17).** The join screen now asks each player for a name and a short description of what they look like. "Draw me" sends the description to an image model (FLUX.1 schnell on Cloudflare Workers AI), and the result is redrawn as ink on old paper and shown on the TV lobby as each guest joins. Each player can draw up to three times, and a word filter on both the phone and the server keeps rude descriptions off the TV. If the service is unavailable, out of its free allowance, or slow, the phone uses the closest pre-drawn portrait instead.
-- **Logging portraits for evals (Nov 20).** Each drawing, or failed attempt, is now sent to PostHog's AI observability as a generation record with the prompt, the picture, latency, any error, and a prompt version, so it can be scored in PostHog's Evaluations tab.
-- **Portrait prompt v2 (Nov 20).** The prompt was revised to put the player's description first, require every described feature to appear, let the player's clothes override the default style, and match the avatar style from our Figma file. The prompt version was set to v2 so that the two versions can be compared.
-- **No dead ends when drawings run out (Nov 20).** The three-drawing limit was enforced in the database, but the phone's own count reset on reload, so the button kept failing. The server now answers with a fallback, and the phone keeps its current portrait or uses a pre-drawn one and greys out the button.
-- **Trapped Below, a second story (Nov 17).** A co-operative submarine story with a saboteur, paired repairs, all-hands emergencies using phone sensors, meetings, and a vote. It was designed around "one place to look": idle phones go dark and point players to the TV, while phones that need attention chime and glow.
-- **Marlowe Manor onboarding (Nov 19).** A short narrated intro on the TV, then an optional practice round for players who have not played before, plus a guest book that each player signs on their phone before the night begins.
-- **Where-to-look cues (Nov 19).** Across the game, the TV names the players who should check their phones, and phones show "Eyes on the TV" when they are not needed and flash "Your move" (with a short vibration on Android) when they are.
-- **Analytics restructure (Nov 22).** PostHog events were split into game-wide events shared by all stories and story-specific events, so the stories can be compared.
+- **Generative portraits.** The join screen now asks each player for a name and a short description of what they look like. "Draw me" sends the description to an image model (FLUX.1 schnell on Cloudflare Workers AI), and the result is redrawn as ink on old paper and shown on the TV lobby as each guest joins. Each player can draw up to three times, and a word filter on both the phone and the server keeps rude descriptions off the TV. If the service is unavailable, out of its free allowance, or slow, the phone uses the closest pre-drawn portrait instead.
+- **Logging portraits for evals.** Each drawing, or failed attempt, is now sent to PostHog's AI observability as a generation record with the prompt, the picture, latency, any error, and a prompt version, so it can be scored in PostHog's Evaluations tab.
+- **Portrait prompt v2.** The prompt was revised to put the player's description first, require every described feature to appear, let the player's clothes override the default style, and match the avatar style from our Figma file. The prompt version was set to v2 so that the two versions can be compared.
+- **No dead ends when drawings run out.** The three-drawing limit was enforced in the database, but the phone's own count reset on reload, so the button kept failing. The server now answers with a fallback, and the phone keeps its current portrait or uses a pre-drawn one and greys out the button.
+- **Trapped Below, a second story.** A co-operative submarine story with a saboteur, paired repairs, all-hands emergencies using phone sensors, meetings, and a vote. It was designed around "one place to look": idle phones go dark and point players to the TV, while phones that need attention chime and glow.
+- **Marlowe Manor onboarding.** A short narrated intro on the TV, then an optional practice round for players who have not played before, plus a guest book that each player signs on their phone before the night begins.
+- **Where-to-look cues.** Across the game, the TV names the players who should check their phones, and phones show "Eyes on the TV" when they are not needed and flash "Your move" (with a short vibration on Android) when they are.
+- **Analytics restructure.** PostHog events were split into game-wide events shared by all stories and story-specific events, so the stories can be compared.
 
 The onboarding and where-to-look changes respond directly to our midterm feedback about players not knowing whether to look at the phone or the TV, and about adding vibration and clearer instructions on the phone.
 
@@ -93,15 +93,6 @@ The portrait feature is the first place where our game depends on a model's outp
 - **Edge-case handling.** The fallback to pre-drawn portraits and the "out of drawings" response are designed for the cases where the model is unavailable or limits are reached, so a player is never stuck. In Week 6 terms, this is a failstate the system handles, rather than a silent failure.
 - **Pass^k rather than a demo.** In a party game every player gets a portrait, so the experience depends on most portraits in a session being acceptable, not on one good example. This is closer to pass^k than pass@k.
 
-The logging is in place, but we have not yet written an eval rubric or reviewed a set of traces. As a starting point for the final presentation, I would propose rubric lines such as the following. These are my suggestions, not criteria the group has agreed on:
-
-- The portrait shows every feature the player described (pass or fail).
-- The portrait matches our ink-on-paper avatar style (pass or fail).
-- The portrait contains nothing offensive or unflattering that the player did not ask for (pass or fail).
-- A portrait, either generated or pre-drawn, appears within a reasonable time, so no player waits on a blank screen.
-
-Following the lecture, these should be tested first by reading real traces together and calibrating our labels, before relying on an automated grader.
-
 #### Questions and next steps
 
 - Review a set of real portrait traces as a team, label them pass or fail, and turn the patterns into a rubric.
@@ -110,4 +101,4 @@ Following the lecture, these should be tested first by reading real traces toget
 - Prepare an evals section for the final presentation, including criteria, rubrics, and what our traces show.
 - Consider customer support and a pricing model, as listed in our discussion notes.
 
-**AI-use disclosure:** I used Anthropic's Claude to summarize the Week 10 lecture and guest lecture slides, to review our group branch's commit history for November 17 to 22, and to draft this entry from those materials and our group discussion notes. The commits described were made with the help of Claude Code.
+**AI-use disclosure:** I used Anthropic's Claude to summarize the Week 10 lecture and guest lecture slides, to review our group's commit history for the week, and to draft this entry from those materials and our group discussion notes. The commits described were made with the help of Claude Code.
