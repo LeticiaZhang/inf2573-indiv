@@ -1,10 +1,10 @@
 # INF2573H Logbook
 
-## Week 10 - AI Evals, a Guest Talk on Post-Training, and Adding Generative Portraits
+## Week 9 - AI Evals, a Guest Talk on Post-Training, and Adding Generative Portraits
 
 ### Part 1: Lecture Notes
 
-**Sources:** *How do you evaluate a black box?*, Week 10 lecture slides, Majid Behboudi and Mazi Javidiani; and the guest lecture slides by Eugene Cho (Member of Technical Staff, Cohere). Page references refer to the respective PDFs.
+**Sources:** *How do you evaluate a black box?*, Week 9 lecture slides, Majid Behboudi and Mazi Javidiani; and the guest lecture slides by Eugene Cho (Member of Technical Staff, Cohere). Page references refer to the respective PDFs.
 
 #### What an eval is
 
@@ -101,4 +101,4 @@ The portrait feature is the first place where our game depends on a model's outp
 - Prepare an evals section for the final presentation, including criteria, rubrics, and what our traces show.
 - Consider customer support and a pricing model, as listed in our discussion notes.
 
-**AI-use disclosure:** I used Anthropic's Claude to summarize the Week 10 lecture and guest lecture slides, to review our group's commit history for the week, and to draft this entry from those materials and our group discussion notes. The commits described were made with the help of Claude Code.
+**AI-use disclosure:** I used Anthropic's Claude to summarize the Week 9 lecture and guest lecture slides, to review our group's commit history for the week, and to draft this entry from those materials and our group discussion notes. The commits described were made with the help of Claude Code.
