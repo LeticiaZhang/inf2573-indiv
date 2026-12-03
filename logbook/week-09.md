@@ -78,11 +78,7 @@ Our group's changes to the game this week, made with the help of Claude Code, sh
 - **Portrait prompt v2.** The prompt was revised to put the player's description first, require every described feature to appear, let the player's clothes override the default style, and match the avatar style from our Figma file. The prompt version was set to v2 so that the two versions can be compared.
 - **No dead ends when drawings run out.** The three-drawing limit was enforced in the database, but the phone's own count reset on reload, so the button kept failing. The server now answers with a fallback, and the phone keeps its current portrait or uses a pre-drawn one and greys out the button.
 - **Trapped Below, a second story.** A co-operative submarine story with a saboteur, paired repairs, all-hands emergencies using phone sensors, meetings, and a vote. It was designed around "one place to look": idle phones go dark and point players to the TV, while phones that need attention chime and glow.
-- **Marlowe Manor onboarding.** A short narrated intro on the TV, then an optional practice round for players who have not played before, plus a guest book that each player signs on their phone before the night begins.
-- **Where-to-look cues.** Across the game, the TV names the players who should check their phones, and phones show "Eyes on the TV" when they are not needed and flash "Your move" (with a short vibration on Android) when they are.
 - **Analytics restructure.** PostHog events were split into game-wide events shared by all stories and story-specific events, so the stories can be compared.
-
-The onboarding and where-to-look changes respond directly to our midterm feedback about players not knowing whether to look at the phone or the TV, and about adding vibration and clearer instructions on the phone.
 
 #### Connecting our work to evals
 
