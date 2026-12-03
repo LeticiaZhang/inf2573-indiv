@@ -4,11 +4,9 @@
 
 ### Part 1: Lecture Notes
 
-**Source:** *INF2573H Week 01 Slides*, Majid Behboudi and Mazi Javidiani. Page references refer to the uploaded lecture PDF.
+Scarry explains artifacts through bodily needs, and McLuhan describes technologies as extensions of the body. Norman's door gives that idea a practical test. If people keep pulling a door that opens with a push, examine the handle before blaming the people. The four orders of design extend that question from objects to interactions, organizations, and social conditions.
 
-Scarry explains artifacts through bodily needs, and McLuhan describes technologies as extensions of the body. Norman's door gives that idea a practical test. If people keep pulling a door that opens with a push, examine the handle before blaming the people. The four orders of design extend that question from objects to interactions, organizations, and social conditions. (pp. 13–20)
-
-AI can produce a first sketch quickly. People still choose the problem, judge the result, and answer for its consequences. Vicente's Human-tech ladder includes the team conditions that make judgment possible. Meadows asks what goal a system serves, and Ashby's requisite variety asks whether people have enough ways to respond when the system acts. The studio loop of generating, running, and revising a disposable sketch gives us a place to practise those judgments. (pp. 21–31, 39–40)
+AI can produce a first sketch quickly. People still choose the problem, judge the result, and answer for its consequences. Vicente's Human-tech ladder includes the team conditions that make judgment possible. Meadows asks what goal a system serves, and Ashby's requisite variety asks whether people have enough ways to respond when the system acts. The studio loop of generating, running, and revising a disposable sketch gives us a place to practise those judgments.
 
 #### Lecture reflection
 
@@ -38,13 +36,11 @@ I’ll keep checking the GitHub connection, use the chat and syllabus to coordin
 
 ### Part 1: Lecture Notes
 
-**Source:** *INF2573H Week 02 Slides*, Majid Behboudi and Mazi Javidiani, September 17, 2026. Page references refer to the lecture PDF.
+A vision describes what changes for a particular person. Strategy sets priorities and trade-offs, and positioning explains why someone would choose the product over what they already use. A customer experience vision also identifies decisions people should control.
 
-A vision describes what changes for a particular person. Strategy sets priorities and trade-offs, and positioning explains why someone would choose the product over what they already use. A customer experience vision also identifies decisions people should control. (pp. 4–14)
+A North Star Metric captures value users receive. Teams choose inputs they can influence, then test whether changing those inputs improves the outcome. Sign-ups and session length are weak candidates when either can increase while the experience gets worse.
 
-A North Star Metric captures value users receive. Teams choose inputs they can influence, then test whether changing those inputs improves the outcome. Sign-ups and session length are weak candidates when either can increase while the experience gets worse. (pp. 16–25)
-
-Verbeek's account of technological mediation explains how an artifact shapes what people notice and do. Latour's seatbelt example shows how a designer can build an expectation into an object. Choosing a metric has a similar effect because it influences what a team builds and rewards. (pp. 27–35)
+Verbeek's account of technological mediation explains how an artifact shapes what people notice and do. Latour's seatbelt example shows how a designer can build an expectation into an object. Choosing a metric has a similar effect because it influences what a team builds and rewards.
 
 #### Lecture reflection
 
@@ -84,11 +80,9 @@ Complete the template with a candidate metric and its assumptions. Narrow the fi
 
 ### Part 1: Lecture Notes
 
-**Source:** *INF2573H Week 03 Slides*, Majid Behboudi and Mazi Javidiani, September 24, 2026. Page references refer to the lecture PDF.
+Torres's opportunity solution tree links an outcome to an unmet need, possible solutions, and experiments. A branch is a hypothesis. Asking about the last time something happened gives the team evidence it can trace to a person's experience. An AI summary can lose the detail that explains why someone acted, so interpretations need to be checked against the interview.
 
-Torres's opportunity solution tree links an outcome to an unmet need, possible solutions, and experiments. A branch is a hypothesis. Asking about the last time something happened gives the team evidence it can trace to a person's experience. An AI summary can lose the detail that explains why someone acted, so interpretations need to be checked against the interview. (pp. 3–18, 27–32)
-
-Savoia's pretotyping approach tests whether people will take up an idea. Getting a prototype running answers a separate question about feasibility. Dorst describes framing as reasoning back from the value we want to create while the mechanism and form are still open. Together these ideas give a team permission to revisit its first solution. (pp. 19–26)
+Savoia's pretotyping approach tests whether people will take up an idea. Getting a prototype running answers a separate question about feasibility. Dorst describes framing as reasoning back from the value we want to create while the mechanism and form are still open. Together these ideas give a team permission to revisit its first solution.
 
 #### Lecture reflection
 
@@ -122,11 +116,9 @@ Check the same-Wi-Fi join flow and use our North Star to guide observation. Prep
 
 ### Part 1: Lecture Notes
 
-**Source:** *INF2573H Week 05 Slides*, Majid Behboudi and Mazi Javidiani, October 8, 2026. Page references refer to the lecture PDF.
+Kent Beck's spike is a short investigation of an uncertainty that blocks a decision. The design version starts with one risky assumption, names an observation that would disprove it, and builds the smallest probe that could produce that observation. Savoia distinguishes a test of demand from a test of whether the technology runs. When a live model is involved, the probe should also expose how the product behaves when the model fails.
 
-Kent Beck's spike is a short investigation of an uncertainty that blocks a decision. The design version starts with one risky assumption, names an observation that would disprove it, and builds the smallest probe that could produce that observation. Savoia distinguishes a test of demand from a test of whether the technology runs. When a live model is involved, the probe should also expose how the product behaves when the model fails. (pp. 2–13)
-
-Prioritization frameworks make trade-offs visible. RICE rewards low effort, while Meadows' leverage points ask whether a change affects the system's underlying goal. Camuffo et al.'s research on hypothesis testing gives a reason to write down what would make us abandon a bet before we see the results. (pp. 15–17)
+Prioritization frameworks make trade-offs visible. RICE rewards low effort, while Meadows' leverage points ask whether a change affects the system's underlying goal. Camuffo et al.'s research on hypothesis testing gives a reason to write down what would make us abandon a bet before we see the results.
 
 #### Lecture reflection
 
@@ -178,11 +170,9 @@ Agree on that criterion with the team before testing. Watch a real friend group 
 
 ### Part 1: Lecture Notes
 
-**Source:** *INF2573H Week 06 Slides*, Majid Behboudi and Mazi Javidiani, October 15, 2026. Page references refer to the lecture PDF.
+A vertical slice follows one real task from the user's first action through a model call to an outcome they can use. Amershi et al.'s *Guidelines for Human-AI Interaction* address four moments: first use, routine use, an error, and change over time. G2 asks us to communicate limits. G8 and G9 support dismissal and correction, and G10 narrows the service when the system is unsure.
 
-A vertical slice follows one real task from the user's first action through a model call to an outcome they can use. Amershi et al.'s *Guidelines for Human-AI Interaction* address four moments: first use, routine use, an error, and change over time. G2 asks us to communicate limits. G8 and G9 support dismissal and correction, and G10 narrows the service when the system is unsure. (pp. 3–12)
-
-Google PAIR describes context errors in which a system carries out a task but misreads the person's situation. A plausible mistake can pass unnoticed. Bainbridge's *Ironies of Automation* raises a related question about who must exercise judgment when automation reaches its limit. Both matter when an AI output about one person becomes visible to others. (pp. 13–19, 22–25)
+Google PAIR describes context errors in which a system carries out a task but misreads the person's situation. A plausible mistake can pass unnoticed. Bainbridge's *Ironies of Automation* raises a related question about who must exercise judgment when automation reaches its limit. Both matter when an AI output about one person becomes visible to others.
 
 #### Lecture reflection
 
@@ -245,8 +235,6 @@ Compare the cost of templates and generated clues. If we choose AI, design the e
 
 ### Part 1: Midterm Feedback Summary
 
-**Source:** *Midterm Feedback*, summary of the feedback session on our midterm presentation, October 22, 2026. The summary was generated by Otter.ai from a recording, and reviewers are identified as Speakers 1 to 4. There was no lecture this week; each group gave a presentation instead.
-
 #### What the reviewers noticed
 
 Reviewers saw value in using screens to bring friends together. During the demo, however, players missed information while deciding whether to look at the TV or their phones. Suggestions included moving personal instructions to the phone, vibrating when it was someone's turn, and checking readability across a living room. Reviewers also noticed improvements in sound, visuals, and player setup.
@@ -289,11 +277,9 @@ Rework the opening around evidence of the need. Clarify where to look at each st
 
 ### Part 1: Lecture Notes
 
-**Sources:** *How do you evaluate a black box?*, Week 9 lecture slides, Majid Behboudi and Mazi Javidiani; and the guest lecture slides by Eugene Cho (Member of Technical Staff, Cohere). Page references refer to the respective PDFs.
-
 #### Lecture notes on evaluating AI
 
-A repeatable eval needs an input, a definition of success, and a grader. The Anthropic reading distinguishes success at least once in several attempts (pass@k) from success on every attempt (pass^k). Husain's advice to inspect traces first gives the team a practical starting point. Read the prompt and output together, label failures, and turn recurring problems into criteria people can apply consistently. Compare prompt versions on the same cases, then check whether those criteria still reflect what people experience in use. (Main lecture, pp. 6–17, 19–29)
+A repeatable eval needs an input, a definition of success, and a grader. The Anthropic reading distinguishes success at least once in several attempts (pass@k) from success on every attempt (pass^k). Husain's advice to inspect traces first gives the team a practical starting point. Read the prompt and output together, label failures, and turn recurring problems into criteria people can apply consistently. Compare prompt versions on the same cases, then check whether those criteria still reflect what people experience in use.
 
 #### Lecture reflection
 
@@ -301,7 +287,7 @@ A lobby full of portraits makes reliability feel different from choosing the nic
 
 #### Guest lecture notes on post-training
 
-Eugene Cho described how tools let a language model use information and functions outside its training. Post-training involves designing tasks, collecting examples, and grading attempts. In reinforcement learning, the reward influences which behaviours get reinforced. The work of defining and checking a good result carries through from model training to product evaluation. (Guest lecture, pp. 13–19)
+Eugene Cho described how tools let a language model use information and functions outside its training. Post-training involves designing tasks, collecting examples, and grading attempts. In reinforcement learning, the reward influences which behaviours get reinforced. The work of defining and checking a good result carries through from model training to product evaluation.
 
 #### Guest lecture reflection
 
@@ -342,11 +328,9 @@ Label real traces together and turn recurring failures into pass/fail criteria f
 
 ### Part 1: Lecture Notes
 
-**Source:** Guest lecture by Amin Bagheri (Director, Data Strategy & Governance), "How to launch agentic systems in highly regulated systems (banking)." These notes are based on my own notes from the talk.
-
 #### Guest lecture notes
 
-In banking, Bagheri described a division of work in which AI prepares evidence, flags gaps, and proposes a draft. The authorized person checks the sources, weighs uncertainty, and can challenge, pause, or escalate the decision. A mandatory approval step only gives someone meaningful control if the evidence is accessible under their actual workload.
+In banking, guest speaker Amin Bagheri described a division of work in which AI prepares evidence, flags gaps, and proposes a draft. The authorized person checks the sources, weighs uncertainty, and can challenge, pause, or escalate the decision. A mandatory approval step only gives someone meaningful control if the evidence is accessible under their actual workload.
 
 The speaker distinguished predictable operations, such as scripted calculations, from tasks that require interpretation. This extends our control map from Week 4 and Amershi et al.'s guidance on communicating limits. At each step, ask what the system can check and what decision belongs to a person.
 
