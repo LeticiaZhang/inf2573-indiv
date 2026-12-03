@@ -24,7 +24,7 @@ The chat gives us a place to ask questions and coordinate work. GitHub records e
 
 #### Open project questions
 
-We still need to choose a human need, decide which decisions people should control, and identify what would let someone question or reject an AI suggestion. What evidence beyond a working demo would show that the design helps?
+We still need to choose a human need, decide which decisions people should control, and identify what would let someone question or reject an AI suggestion. Scarry and McLuhan give me two questions to bring to our first design discussion: whose difficulty are we addressing, and what ability would our tool extend? At this point we had chosen how to work together and still had to decide what to build.
 
 #### Next steps
 
@@ -68,7 +68,7 @@ We discussed the template but left the metric open. Session length and story cou
 
 #### What players should control
 
-Roles and votes can shape how friends see each other. I wanted players to be able to question a role, skip an uncomfortable situation, and influence the story themselves.
+Latour's seatbelt example made me look again at the voting mechanic we were considering. If the only way to advance is to cast a vote, the game makes taking a position compulsory, even among friends. I wanted players to be able to question a role, skip an uncomfortable situation, and influence the story themselves.
 
 #### Next steps
 
@@ -96,7 +96,7 @@ We finished the North Star exercise left open in Week 2 and reviewed the first d
 
 #### Our decision to limit rooms to the same Wi-Fi
 
-We limited the current scope to friends joining a room on the same Wi-Fi. Supporting friends in different locations appeared to require a server and extra setup. We still needed to test the local join flow.
+We limited the current scope to friends joining a room on the same Wi-Fi. Supporting friends in different locations appeared to require a server and extra setup. In Dorst's terms, that decision changed the problem we were studying. A friend who couldn't get to the gathering would never reach our join screen. Even a successful local playtest would tell us little about that friend's needs. We still needed to test the local join flow.
 
 #### What the local version lets us investigate
 
@@ -158,7 +158,7 @@ I built [The Last Train](../Pretotypes/the-last-train) in my individual reposito
 
 Automated rule tests and full bot games checked actions, votes, resources, and endings. They could tell me whether the rules worked. Only a real group could show whether friends discussed their clues, felt involved, or wanted to play again.
 
-My proposed bet was that private information plus a shared decision would prompt conversation. Repeated votes with little discussion, or a group that kept looking at phones during discussion time, would count against it.
+Meadows' leverage points helped me explain why I distributed clues across phones: changing who holds the information changes who the group has a reason to hear from. Following Camuffo et al., I can make that idea testable before I see a group play. Repeated votes with little discussion, or a group that kept looking at phones during discussion time, would count against it.
 
 #### Proposed playtest and next steps
 
@@ -219,7 +219,7 @@ I used a fixed narrative and deterministic rules. Rule tests and bot simulations
 
 #### What we chose after comparing pretotypes
 
-After comparing pretotypes, we chose lighter deduction and more interaction. Players would answer fun-fact questions, complete mini-games in pairs, and receive one half of a clue each. Combining the halves gives partners a reason to speak, and using their answers ties the mystery to the people in the room.
+After comparing pretotypes, we chose lighter deduction and more interaction. Players would answer fun-fact questions, complete mini-games in pairs, and receive one half of a clue each. Combining the halves gives partners a reason to speak. It also changes what I was asking of a player. In Last Light, someone could keep a fictional motive private. With our team's fun-fact mechanic, withholding a personal answer could leave a partner short of a clue. I would test whether a player could pass without feeling they had let their partner down.
 
 #### How a generated clue could go wrong
 
@@ -263,7 +263,7 @@ After presenting, we pooled the notes each of us had taken on comments from gues
 
 #### What the feedback changed for me
 
-The comment that our pitch felt like a portfolio applied directly to my opening. I had described the process before establishing why friends needed the game. For the final, I would lead with evidence of the problem, then explain our North Star.
+Torres's distinction between an opportunity and a solution helped me see the gap in my introduction. Our tests gave me a concrete example of players missing a turn while looking at the other screen. I could use that to explain a change to our demo. To explain why friends wanted the game in the first place, I would need an account of a gathering from our discovery interviews.
 
 Players also missed prompts while switching between the TV and phone. Clearer phone instructions and a vibration cue were worth testing in a living room, with different screen setups and both quiet and outgoing players. The proposed workplace audience raises another question: would someone feel comfortable passing on a personal question with their manager in the room?
 
@@ -297,7 +297,7 @@ Cho's account made me look again at our instruction to match the game's pen-and-
 
 #### Our discussion about AI and the final presentation
 
-We agreed that the final presentation should show the feedback we received, how we responded, and how we evaluated AI outputs. We discussed using AI in gameplay or for troubleshooting, plus customer support and pricing. We noticed several teams using Gemini. Even if we kept AI behind the scenes, we would still need a rubric for what it produced.
+We agreed that the final presentation should show the feedback we received, how we responded, and how we evaluated AI outputs. I took part in the discussion about whether AI belonged in gameplay or could help us troubleshoot. We also discussed customer support and pricing. We noticed several teams using Gemini. Even if we kept AI behind the scenes, we would still need a rubric for what it produced.
 
 The professor suggested making the game generative and acknowledged the difficulty. We considered a narrator that reacts to play, player-generated settings, and using Claude to direct Codex or Gemini on visuals. We also discussed reusing group dynamics across themes. We chose generative character portraits first because they fit our established visual style and had a clear place in the join flow.
 
@@ -316,7 +316,7 @@ These were team changes made with Claude Code.
 
 I would score each requested feature against its portrait, compare v1 and v2 using the same descriptions, and count redraws and fallbacks. A group needs acceptable results for everyone, which makes success across a full session more informative than a single good image. The logs support that comparison, but we hadn't yet established that v2 performed better.
 
-I would also ask how long we need to retain appearance descriptions for evaluation and what repeated draws cost as more groups play.
+Logging appearance descriptions lets us check a portrait against what its player asked for. It also leaves a record after the evening ends, so I would set a retention period before collecting more examples. The free image allowance raises a separate pricing question. If the provider reduced it, each redraw could cost us money. Passing that cost to the host could make larger gatherings more expensive, while cutting redraws would give a poorly represented player fewer chances to get a portrait they recognize. We hadn't tested what hosts would pay.
 
 #### Next steps for evaluation and operations
 
@@ -350,11 +350,11 @@ I compared first-use guidance in *Arknights*, *Clash Royale*, *CapCut*, and *Aff
 
 #### The guest book I added
 
-I added a pen-and-ink visitors' book to the TV. Players sign on their phones and see their signatures appear beside their portraits. Once everyone signs, or the host closes the book, it seals with wax and the introduction begins. The same interaction sets the dinner-party atmosphere and tells the host who is ready.
+I added a pen-and-ink visitors' book to the TV. Players sign on their phones and see their signatures appear beside their portraits. Once everyone signs, or the host closes the book, it seals with wax and the introduction begins. The same interaction sets the dinner-party atmosphere and tells the host who is ready. Bagheri's distinction between automation and human authority helped me see the value of the host override here. The software can count signatures. The host can look around the room and decide whether everyone is ready to begin.
 
 #### How our team clarified which screen to watch
 
-To address midpoint feedback, the TV names the players who need to act and tells them what to do on their phones. Idle phones show “Eyes on the TV.” When a phone needs attention, it flashes “Your move” and vibrates briefly on Android.
+At midpoint, players missed instructions while looking at the other screen. That brought me back to Norman's door: the cue has to be visible where the person is already looking. We put the player's name and next phone action on the TV. Idle phones show “Eyes on the TV.” When a phone needs attention, it flashes “Your move” and vibrates briefly on Android.
 
 #### What our group found while testing Trapped Below
 
